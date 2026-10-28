@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>Label</key>
+    <string>com.11hopem.wake-up-for-work</string>
+    <key>ProgramArguments</key>
+    <array>
+        <string>/usr/bin/python3</string>
+        <string>/Users/umut/mycodespaces/wake-up-for-work/scripts/run_cycle.py</string>
+    </array>
+    <key>StartInterval</key>
+    <integer>18000</integer>
+    <key>RunAtLoad</key>
+    <true/>
+    <key>StandardOutPath</key>
+    <string>/Users/umut/mycodespaces/wake-up-for-work/data/daemon.log</string>
+    <key>StandardErrorPath</key>
+    <string>/Users/umut/mycodespaces/wake-up-for-work/data/daemon_error.log</string>
+    <key>WorkingDirectory</key>
+    <string>/Users/umut/mycodespaces/wake-up-for-work</string>
+</dict>
+</plist>

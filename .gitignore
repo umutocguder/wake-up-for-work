@@ -1,0 +1,52 @@
+# Created by 11Hopem
+# Copyright (c) 2026 11Hopem. All rights reserved.
+# Licensed under 11Hopem Proprietary License.
+
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Environments and Secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.cert
+*.crt
+*credentials*.json
+*service-account*.json
+secrets.json
+secrets.plist
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Logs and runtime artifacts
+logs/
+*.log
+data/backups/
+data/runtime/
+*.sqlite
+*.sqlite3
+
+# OS metadata
+.DS_Store
+Thumbs.db
+
+# Internal AI context & prompt files
+AGENTS.md
+CLAUDE.md
+WORKLOG.md
+.cursorrules
+.clinerules
+*.agent.md

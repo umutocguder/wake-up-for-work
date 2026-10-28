@@ -1,0 +1,14 @@
+{
+  "name": "wake-up-for-work",
+  "version": "1.0.0",
+  "description": "Autonomous macOS Wake & AI Prompt Continuity Daemon by 11Hopem",
+  "main": "src/wake_scheduler.py",
+  "author": "11Hopem <umutocgdr@gmail.com>",
+  "license": "11Hopem-Proprietary",
+  "scripts": {
+    "test": "python3 -m unittest discover -s tests",
+    "cycle": "python3 scripts/run_cycle.py",
+    "backup": "python3 scripts/backup.py",
+    "sched": "pmset -g sched"
+  }
+}
