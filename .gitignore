@@ -34,8 +34,8 @@ env/
 # Logs and runtime artifacts
 logs/
 *.log
-data/backups/
-data/runtime/
+data/*
+!data/.gitkeep
 *.sqlite
 *.sqlite3
 
